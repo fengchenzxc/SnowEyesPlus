@@ -1,3 +1,5 @@
+
+
 # SnowEyesPlus
 
 `SnowEyesPlus` 是在 `SnowEyes-v0.3.0` 基础上持续演进出来的 MV3 浏览器插件版本。  
@@ -284,6 +286,7 @@ SnowEyesPlus/
 ├── kscan_fingerprint.json
 ├── webapp.json
 ├── apps.json
+├── logo.png
 └── snow_x25.js
 ```
 
